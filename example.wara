@@ -1,0 +1,12 @@
+// WARA (WOR-Ah), an example in Esolang
+
+SCRIPT myScript():
+ characters myChars[]: 
+  char liam;
+  char Zoey;
+ end_characters
+
+ [liam(): walks down memory lane to [/*memory address*/], as he does such, Zoey walks along side him but then diverges to [/*memory address*/]];
+ [As this is occuring, CPU moves from [/*instruction (e.g jmp)*/] to [/*instruction (e.g add)*/]];
+ [{object: apple = CPU.ins[/jmp/], object: eats = CPU.abstins[/exec/]}; as this occurs, liam sees an apple, he picks it up and then eats it];
+END_SCRIPT
